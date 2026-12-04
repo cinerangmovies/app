@@ -1,4 +1,13 @@
 {
+  "geo": {
+    "enabled": true,
+    "defaultRegion": "GLOBAL",
+    "regionOrder": ["US", "CA", "GB", "AU", "IN", "PK", "BD", "GLOBAL"],
+    "cacheTtlMs": 86400000,
+    "detectUrl": "https://ipapi.co/json/",
+    "fallbackCountry": "GLOBAL"
+  },
+
   "banner": {
     "enabled": false,
     "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh7l2rk82IOSBSQxyQsinpbmAeCm4zwG2X81LgdiOgPDOKWJ3Sh83NO7MrnzDqhIJI2LUL0q53ae_gXdMlzwv9qX1vMnsX1OondVwDSCV9a2oFKt59cTpQqGWbFMBHftsx2x2ojjs-kdw0n1ZZV24-zCjqcSvRSuejMe-Cgevc0YxApTZgfwLMB5pRdQgZ4/s320/buy_now_banner_320x50.png",
@@ -7,7 +16,21 @@
     "cacheFile": "banner_image_cache.png",
     "cachePrefs": "banner_image_prefs",
     "cacheKeyTime": "banner_image_time",
-    "cacheKeyUrl": "banner_image_url"
+    "cacheKeyUrl": "banner_image_url",
+    "geoTargets": [
+      {
+        "regions": ["US", "CA"],
+        "enabled": true,
+        "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh7l2rk82IOSBSQxyQsinpbmAeCm4zwG2X81LgdiOgPDOKWJ3Sh83NO7MrnzDqhIJI2LUL0q53ae_gXdMlzwv9qX1vMnsX1OondVwDSCV9a2oFKt59cTpQqGWbFMBHftsx2x2ojjs-kdw0n1ZZV24-zCjqcSvRSuejMe-Cgevc0YxApTZgfwLMB5pRdQgZ4/s320/buy_now_banner_320x50.png",
+        "clickUrl": "https://dash-core.techovra.com"
+      },
+      {
+        "regions": ["IN", "PK", "BD"],
+        "enabled": true,
+        "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh7l2rk82IOSBSQxyQsinpbmAeCm4zwG2X81LgdiOgPDOKWJ3Sh83NO7MrnzDqhIJI2LUL0q53ae_gXdMlzwv9qX1vMnsX1OondVwDSCV9a2oFKt59cTpQqGWbFMBHftsx2x2ojjs-kdw0n1ZZV24-zCjqcSvRSuejMe-Cgevc0YxApTZgfwLMB5pRdQgZ4/s320/buy_now_banner_320x50.png",
+        "clickUrl": "https://dash-core.techovra.com"
+      }
+    ]
   },
 
   "interstitialOne": {
@@ -33,6 +56,48 @@
         "buttonText": "Visit Now",
         "buttonUrl": "https://techovra.com"
       }
+    ],
+    "geoTargets": [
+      {
+        "regions": ["US", "CA", "GB", "AU"],
+        "enabled": true,
+        "closeDelayMs": 5000,
+        "cooldownMs": 25000,
+        "cooldownMoviePageMs": 45000,
+        "items": [
+          {
+            "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4JbOTfzuwrDcVPVuKTtmfqCrZ-uDVzWUsz5r9tnm8OH3QMqe3_KtsdtgeNyRZYJJAuaRT455PMDo-B8p1bXroU3_PPr2nI8VCZp9i-fmj52LSTW1pjqfmcDTKc6wwY__rjZpf8lmby8UXkZwySfqNfFmli6SupQKIxmY1gatK9bnG-tuv79uXCDYVhuq7/s512/cinerang_icon.png",
+            "title": "PREMIUM FITNESS APP",
+            "buttonText": "GET IT NOW",
+            "buttonUrl": "https://play.google.com/store/apps/details?id=com.dts.freefireth"
+          },
+          {
+            "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA4nFtdTGDhjculqiNFeLJm6CKamsL7COQ4q-lWpuooA&s=10",
+            "title": "Book Your Next Trip",
+            "buttonText": "EXPLORE",
+            "buttonUrl": "https://techovra.com"
+          }
+        ]
+      },
+      {
+        "regions": ["IN", "PK", "BD"],
+        "enabled": true,
+        "closeDelayMs": 8000,
+        "cooldownMs": 35000,
+        "cooldownMoviePageMs": 70000,
+        "items": [
+          {
+            "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4JbOTfzuwrDcVPVuKTtmfqCrZ-uDVzWUsz5r9tnm8OH3QMqe3_KtsdtgeNyRZYJJAuaRT455PMDo-B8p1bXroU3_PPr2nI8VCZp9i-fmj52LSTW1pjqfmcDTKc6wwY__rjZpf8lmby8UXkZwySfqNfFmli6SupQKIxmY1gatK9bnG-tuv79uXCDYVhuq7/s512/cinerang_icon.png",
+            "title": "FREE FIRE DIAMONDS",
+            "buttonText": "INSTALL",
+            "buttonUrl": "https://play.google.com/store/apps/details?id=com.dts.freefireth"
+          }
+        ]
+      },
+      {
+        "regions": ["GLOBAL"],
+        "enabled": true
+      }
     ]
   },
 
@@ -44,6 +109,31 @@
     "cooldownMoviePageMs": 60000,
     "urls": [
       "https://games.techovra.com"
+    ],
+    "geoTargets": [
+      {
+        "regions": ["US", "CA", "GB", "AU"],
+        "enabled": true,
+        "closeDelayMs": 8000,
+        "longCloseDelayMs": 20000,
+        "cooldownMs": 25000,
+        "cooldownMoviePageMs": 50000,
+        "urls": [
+          "https://games.techovra.com",
+          "https://techovra.com"
+        ]
+      },
+      {
+        "regions": ["IN", "PK", "BD"],
+        "enabled": true,
+        "closeDelayMs": 12000,
+        "longCloseDelayMs": 30000,
+        "cooldownMs": 35000,
+        "cooldownMoviePageMs": 70000,
+        "urls": [
+          "https://games.techovra.com"
+        ]
+      }
     ]
   },
 
@@ -61,6 +151,44 @@
       "https://techovra.blogspot.com/",
       "https://techovra.blogspot.com/2026/10/personal-loan-processing-fee-real-cost.html",
       "https://travel-techovra.blogspot.com/2026/09/Why%20Most%20Travelers%20Visit%20Paris%20in%202026.html"
+    ],
+    "geoTargets": [
+      {
+        "regions": ["US", "CA", "GB", "AU"],
+        "enabled": true,
+        "closeDelayMs": 25000,
+        "firstIntervalMs": 480000,
+        "firstMinMs": 720000,
+        "firstMaxMs": 1440000,
+        "repeatMinMs": 1260000,
+        "repeatMaxMs": 1740000,
+        "minGapAfterInterstitialMs": 480000,
+        "countdownWindowMs": 20000,
+        "urls": [
+          "https://techovra.blogspot.com/",
+          "https://travel-techovra.blogspot.com/2026/09/Why%20Most%20Travelers%20Visit%20Paris%20in%202026.html"
+        ]
+      },
+      {
+        "regions": ["IN", "PK", "BD"],
+        "enabled": true,
+        "closeDelayMs": 35000,
+        "firstIntervalMs": 720000,
+        "firstMinMs": 1080000,
+        "firstMaxMs": 2160000,
+        "repeatMinMs": 1800000,
+        "repeatMaxMs": 2400000,
+        "minGapAfterInterstitialMs": 720000,
+        "countdownWindowMs": 25000,
+        "urls": [
+          "https://techovra.blogspot.com/",
+          "https://techovra.blogspot.com/2026/10/personal-loan-processing-fee-real-cost.html"
+        ]
+      },
+      {
+        "regions": ["GLOBAL"],
+        "enabled": true
+      }
     ]
   },
 
@@ -73,6 +201,35 @@
     "urls": [
       "https://dash-core.blogspot.com",
       "https://facebook.com"
+    ],
+    "geoTargets": [
+      {
+        "regions": ["US", "CA", "GB", "AU"],
+        "continueAdEnabled": true,
+        "message": "Watch a short ad to unlock this movie.",
+        "label": "ADVERTISEMENT",
+        "closeSymbol": "✕",
+        "continueText": "CONTINUE",
+        "urls": [
+          "https://dash-core.blogspot.com",
+          "https://facebook.com"
+        ]
+      },
+      {
+        "regions": ["IN", "PK", "BD"],
+        "continueAdEnabled": true,
+        "message": "Watch a short ad to continue watching.",
+        "label": "ADVERTISEMENT",
+        "closeSymbol": "✕",
+        "continueText": "CONTINUE",
+        "urls": [
+          "https://dash-core.blogspot.com"
+        ]
+      },
+      {
+        "regions": ["GLOBAL"],
+        "continueAdEnabled": false
+      }
     ]
   },
 
