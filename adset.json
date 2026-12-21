@@ -5,7 +5,8 @@
     "regionOrder": ["US", "CA", "GB", "AU", "IN", "PK", "BD", "GLOBAL"],
     "cacheTtlMs": 86400000,
     "detectUrl": "https://ipapi.co/json/",
-    "fallbackCountry": "GLOBAL"
+    "fallbackCountry": "GLOBAL",
+    "forceRefreshToken": "v1"
   },
 
   "banner": {
@@ -133,6 +134,10 @@
         "urls": [
           "https://games.techovra.com"
         ]
+      },
+      {
+        "regions": ["GLOBAL"],
+        "enabled": true
       }
     ]
   },
