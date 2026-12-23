@@ -1,70 +1,90 @@
 {
   "banner": {
-    "enabled": true,
-    "imageUrl": "",
-    "clickUrl": "",
+    "enabled": false,
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh7l2rk82IOSBSQxyQsinpbmAeCm4zwG2X81LgdiOgPDOKWJ3Sh83NO7MrnzDqhIJI2LUL0q53ae_gXdMlzwv9qX1vMnsX1OondVwDSCV9a2oFKt59cTpQqGWbFMBHftsx2x2ojjs-kdw0n1ZZV24-zCjqcSvRSuejMe-Cgevc0YxApTZgfwLMB5pRdQgZ4/s320/buy_now_banner_320x50.png",
+    "clickUrl": "https://dash-core.techovra.com",
     "openMode": "custom_tab",
-    "cacheTtlMs": 86400000,
+    "cacheTtlMs": 172800000,
     "cacheFile": "banner_image_cache.png",
     "cachePrefs": "banner_image_prefs",
     "cacheKeyTime": "banner_image_time",
     "cacheKeyUrl": "banner_image_url"
   },
+
   "interstitialOne": {
-    "enabled": true,
-    "closeDelayMs": 5000,
-    "cooldownMs": 60000,
-    "cooldownMoviePageMs": 120000,
+    "enabled": false,
+    "closeDelayMs": 6000,
+    "cooldownMs": 30000,
+    "cooldownMoviePageMs": 60000,
     "openMode": "custom_tab",
-    "imageCacheTtlMs": 86400000,
+    "imageCacheTtlMs": 172800000,
     "cacheFile": "ad_popup_image_cache.png",
     "cachePrefs": "ad_popup_image_prefs",
     "cacheKeyTime": "ad_popup_image_time",
     "cacheKeyUrl": "ad_popup_image_url",
     "items": [
       {
-        "imageUrl": "",
-        "title": "",
+        "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4JbOTfzuwrDcVPVuKTtmfqCrZ-uDVzWUsz5r9tnm8OH3QMqe3_KtsdtgeNyRZYJJAuaRT455PMDo-B8p1bXroU3_PPr2nI8VCZp9i-fmj52LSTW1pjqfmcDTKc6wwY__rjZpf8lmby8UXkZwySfqNfFmli6SupQKIxmY1gatK9bnG-tuv79uXCDYVhuq7/s512/cinerang_icon.png",
+        "title": "BE FIT AT HOME",
         "buttonText": "BUY NOW",
-        "buttonUrl": ""
+        "buttonUrl": "https://play.google.com/store/apps/details?id=com.dts.freefireth"
+      },
+      {
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA4nFtdTGDhjculqiNFeLJm6CKamsL7COQ4q-lWpuooA&s=10",
+        "title": "Travel Today",
+        "buttonText": "Visit Now",
+        "buttonUrl": "https://techovra.com"
       }
     ]
   },
+
   "interstitialTwo": {
-    "enabled": true,
-    "closeDelayMs": 5000,
-    "longCloseDelayMs": 15000,
-    "cooldownMs": 60000,
-    "cooldownMoviePageMs": 120000,
+    "enabled": false,
+    "closeDelayMs": 10000,
+    "longCloseDelayMs": 25000,
+    "cooldownMs": 30000,
+    "cooldownMoviePageMs": 60000,
     "openMode": "webview",
-    "urls": []
+    "urls": [
+      "https://games.techovra.com"
+    ]
   },
+
   "interstitialThree": {
     "enabled": true,
-    "closeDelayMs": 10000,
-    "firstIntervalMs": 60000,
-    "firstMinMs": 120000,
-    "firstMaxMs": 180000,
-    "repeatMinMs": 180000,
-    "repeatMaxMs": 300000,
-    "minGapAfterInterstitialMs": 30000,
-    "countdownWindowMs": 10000,
+    "closeDelayMs": 30000,
+    "firstIntervalMs": 600000,
+    "firstMinMs": 900000,
+    "firstMaxMs": 1800000,
+    "repeatMinMs": 1560000,
+    "repeatMaxMs": 2100000,
+    "minGapAfterInterstitialMs": 600000,
+    "countdownWindowMs": 20000,
     "openMode": "webview",
-    "urls": []
+    "urls": [
+      "https://techovra.blogspot.com/",
+      "https://techovra.blogspot.com/2026/10/personal-loan-processing-fee-real-cost.html",
+      "https://travel-techovra.blogspot.com/2026/09/Why%20Most%20Travelers%20Visit%20Paris%20in%202026.html"
+    ]
   },
+
   "movieGate": {
-    "continueAdEnabled": true,
-    "message": "Click continue to watch movie",
+    "continueAdEnabled": false,
+    "message": "Watch a Short ad to continue.",
     "label": "ADVERTISEMENT",
     "closeSymbol": "✕",
     "continueText": "CONTINUE",
     "openMode": "webview",
-    "urls": []
+    "urls": [
+      "https://dash-core.blogspot.com",
+      "https://facebook.com"
+    ]
   },
+
   "sharedAdUi": {
     "label": "ADVERTISEMENT",
-    "closeSymbol": "✕",
-    "openBrowserSymbol": "🌐",
+    "closeSymbol": "✖",
+    "openBrowserSymbol": "↗",
     "backSymbol": "←"
   }
 }
