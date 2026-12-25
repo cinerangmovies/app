@@ -1,9 +1,12 @@
 {
+  "startIoAppId": "211138398",
+
   "banner": {
     "enabled": false,
     "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh7l2rk82IOSBSQxyQsinpbmAeCm4zwG2X81LgdiOgPDOKWJ3Sh83NO7MrnzDqhIJI2LUL0q53ae_gXdMlzwv9qX1vMnsX1OondVwDSCV9a2oFKt59cTpQqGWbFMBHftsx2x2ojjs-kdw0n1ZZV24-zCjqcSvRSuejMe-Cgevc0YxApTZgfwLMB5pRdQgZ4/s320/buy_now_banner_320x50.png",
     "clickUrl": "https://dash-core.techovra.com",
     "openMode": "custom_tab",
+    "useStartIoInterstitial": false,
     "cacheTtlMs": 172800000,
     "cacheFile": "banner_image_cache.png",
     "cachePrefs": "banner_image_prefs",
@@ -17,6 +20,7 @@
     "cooldownMs": 30000,
     "cooldownMoviePageMs": 60000,
     "openMode": "custom_tab",
+    "useStartIoInterstitial": false,
     "imageCacheTtlMs": 172800000,
     "cacheFile": "ad_popup_image_cache.png",
     "cachePrefs": "ad_popup_image_prefs",
@@ -39,6 +43,7 @@
     "cooldownMs": 30000,
     "cooldownMoviePageMs": 60000,
     "openMode": "webview",
+    "useStartIoInterstitial": false,
     "urls": [
       "https://games.techovra.com"
     ]
@@ -55,6 +60,7 @@
     "minGapAfterInterstitialMs": 600000,
     "countdownWindowMs": 20000,
     "openMode": "custom_tab",
+    "useStartIoInterstitial": false,
     "urls": [
       "https://www.techovra.com/",
       "https://techovra.blogspot.com/2026/10/personal-loan-processing-fee-real-cost.html",
@@ -69,6 +75,7 @@
     "closeSymbol": "✕",
     "continueText": "CONTINUE",
     "openMode": "webview",
+    "useStartIoInterstitial": false,
     "urls": [
       "https://dash-core.blogspot.com",
       "https://facebook.com"
