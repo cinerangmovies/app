@@ -20,7 +20,7 @@
     "cooldownMs": 30000,
     "cooldownMoviePageMs": 60000,
     "openMode": "custom_tab",
-    "useStartIoInterstitial": false,
+    "useStartIoInterstitial": true,
     "imageCacheTtlMs": 172800000,
     "cacheFile": "ad_popup_image_cache.png",
     "cachePrefs": "ad_popup_image_prefs",
